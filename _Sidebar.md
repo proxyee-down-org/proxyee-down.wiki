@@ -4,7 +4,6 @@
   * [下载与运行][下载与运行]
   * [手动创建任务][手动创建任务]
   * [安装扩展][安装扩展]
-  * [常用设置][常用设置]
 * [问题反馈][问题反馈]
 
 [主页]: https://github.com/proxyee-down-org/proxyee-down/wiki
@@ -12,5 +11,4 @@
 [下载与运行]: https://github.com/proxyee-down-org/proxyee-down/wiki/下载与运行
 [手动创建任务]: https://github.com/proxyee-down-org/proxyee-down/wiki/手动创建任务
 [安装扩展]: https://github.com/proxyee-down-org/proxyee-down/wiki/安装扩展
-[常用设置]: https://github.com/proxyee-down-org/proxyee-down/wiki/常用设置
 [问题反馈]: https://github.com/proxyee-down-org/proxyee-down/wiki/问题反馈
