@@ -1,4 +1,6 @@
-**在使用 Proxyee Down 之前，请先仔细阅读本教程**
+# Proxyee Down使用教程
+
+**在使用 Proxyee Down 之前，请务必阅读一遍本教程**
 
 ## 下载
 
